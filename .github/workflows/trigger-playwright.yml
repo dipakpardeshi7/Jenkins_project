@@ -47,4 +47,3 @@ jobs:
             --header "Authorization: Bearer $TARGET_REPO_TOKEN" \
             https://api.github.com/repos/dipakpardeshi7/Github_Action_2/dispatches \
             --data '{"event_type":"site_code_pushed"}'
-
