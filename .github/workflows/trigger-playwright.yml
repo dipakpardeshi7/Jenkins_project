@@ -39,7 +39,7 @@ jobs:
 
       - name: Trigger automation repository
         env:
-          TARGET_REPO_TOKEN: ${{ secrets.ACTION2_DISPATCH_TOKENN }}
+          TARGET_REPO_TOKEN: ${{ secrets.ACTION2_DISPATCH_TOKEN }}
         run: |
           curl --fail-with-body --silent --show-error \
             --request POST \
